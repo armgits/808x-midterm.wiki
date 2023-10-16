@@ -1,5 +1,3 @@
-# Software Plan
-
 ## Overview
 TODO
 

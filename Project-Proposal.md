@@ -1,6 +1,3 @@
-# Project Proposal
-ENPM808X - Mudit Singal, Abhishekh Reddy and Abhimanyu Saxena
-
 ## Component Description
 TODO
 

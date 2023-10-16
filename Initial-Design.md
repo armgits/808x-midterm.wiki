@@ -1,5 +1,3 @@
-# Initial Design
-
 ## Concepts
 
 Some description

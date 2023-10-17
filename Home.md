@@ -8,6 +8,8 @@ for a 6 degrees of freedom articulated arm.
 
 - [Project Proposal](https://github.com/armgits/808x-midterm/wiki/Project-Proposal)
 
+- [Proposal Video](https://www.youtube.com/watch?v=22xqcIjlW_w)
+
 - [Initial Design](https://github.com/armgits/808x-midterm/wiki/Initial-Design)
 
 - [Initial Backlog](https://github.com/armgits/808x-midterm/wiki/Initial-Backlog)

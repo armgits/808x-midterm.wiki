@@ -7,7 +7,7 @@ Significant concepts are extracted from the backlog as a basis for objects in co
 | Inverse Kinematics      |       `Inverse`      |
 | Inverting the Jacobian  |      `inverse()`     |
 | Target position         |  `input_coordinates` |
-| Joint angles trajectory |     `robot_pose()`   |
+| Joint angles trajectory |     `robot_pose`   |
 | Arm description         |     `Manipulator`    |
 | DH Parameters           |      `dh_params`     |
 | Joint limits            |  `angle_constraints` |

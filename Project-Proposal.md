@@ -1,20 +1,39 @@
 ## Component Description
-TODO
+
+We propose an inverse kinematics solver package for simulating the motion of the 6-DOF articulated arm that will be used on the service rover. Testing the software packages for performing various tasks using the actual arm such as picking and placing objects and operating machine interfaces such as levers, knobs and switches requires verification of the arm motion in a simulation environment. The IK solver package receives a target end-effector position from other software packages responsible for moving the arm to perform tasks. The output will be a stream of joint angles required to move the arm to the target coordinate.
 
 ## Outline of Design and Development Process
-TODO
+
+An initial requirement elicitation is done to create an initial backlog of properties and functionality of the software package. Significant concepts from the backlog are then extracted and used to create a UML diagram consisting of classes and their relations which is further implemented [1].
+
+The software package will be developed using Pair Programming with driver-navigator roles. To ensure the structure and timely progress of the project, a third person, the design keeper will oversee the project. Meticulous unit tests are prepared to ensure proper functioning of all the components of the software package. Usage of good coding practices, static code analysis, linting and memory leak checks are performed at every milestone in addition to unit tests to deliver high-quality code.
+
+C++ with standard above 11 will be the preferred language to utilize object-oriented approach technology while having faster execution times to satisfy the real-time requirement of this software. CMake build system will be used to build the project, allowing for a modular approach towards maintaining code in different files. Since linear algebra is involved in computing the inverse kinematics, Eigen library will be used to leverage functions for matrix operations required for linear algebra [2]. This library is licensed under the Mozilla Public License (MPL) which works well with proprietary code. This license ensures that the library code will maintain MPL license regardless of the proprietary code license.
 
 ## Algorithms/Techniques to be used, planned component function
-TODO
+
+Computing inverse kinematics is done analytically using the Jacobian method. This involves inverting the Jacobian to map the position space to joint space [3]. The planned component functionality is to receive a target position for the end-effector in 3D cartesian coordinates and output joint angles trajectory for the arm to achieve desired motion to follow the input trajectory. Algorithms from the Eigen library will be used for calculating the inverse of jacobian, matrix multiplication for obtaining transformation matrix for forward kinematics.
 
 ## Potential Risks/Unknowns, potential solutions for them
-TODO
+
+An unknown is whether a planner is required to generate joint trajectories. A straight line trajectory is assumed for the motion of end-effector. If this is inadequate, a planner class with RRT* algorithm can be implemented.
 
 ## Final Deliverables
-TODO
+
+GitHub repository to the software package will be provided which contains the source code in the main branch with the steps to build and integrate the package for simulation. A separate branch consists of the documentation in the form of PDF files. The documentation can also be found in the Wiki page of the project repository.
 
 ## Team members and their roles
-TODO
+
+The team consists of a pair and a design keeper as discussed in the development process. The roles are as follows:
+
+|       Person         |      Role       |
+| -------------------- | --------------- |
+|   Abhimanyu Saxena   |    Navigator    |
+|   Abhishekh Reddy    |      Driver     |
+|    Mudit Singal      |  Design Keeper  |
 
 ## References (if any)
-TODO
+
+1. Software Engineering - The Current Practice - Textbook
+2. Eigen Library - [Link](https://gitlab.com/libeigen/eigen)
+3. Inverse Kinematics - [Link](https://en.wikipedia.org/wiki/Inverse_kinematics#:~:text=the%20original%20system.-,The%20Jacobian%20inverse%20technique,-%5Bedit%5D)

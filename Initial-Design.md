@@ -26,6 +26,3 @@ An activity diagram for the main function that leverages the proposed software p
 
 <p align="center"><img src="https://github.com/armgits/808x-midterm/blob/documentation/images/Activity_Diagram.png" height="500"></p>
 <em><p align="center"> Activity diagram of the main program </p></em>
-
-## Dependency Graph
-TODO: Add a dependency graph

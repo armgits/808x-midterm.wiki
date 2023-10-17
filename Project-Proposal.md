@@ -7,7 +7,7 @@ We propose an inverse kinematics solver package for simulating the motion of the
 
 ### Constraints
 
-A middleware such as the Robot Operating System (ROS) cannot be used which means existing solutions such as KDL cannot be used to solve the inverse kinematics problem. The project is also constrained by time which is only four weeks long.
+A middleware such as the ROS cannot be used which means existing solutions such as KDL cannot be used to solve the inverse kinematics problem. The project is also constrained by time which is only four weeks long.
 
 ### Assumptions
 
@@ -46,6 +46,17 @@ The team consists of a pair and a design keeper as discussed in the development 
 |   Abhimanyu Saxena   |    Navigator    |
 |   Abhishekh Reddy    |      Driver     |
 |    Mudit Singal      |  Design Keeper  |
+
+## Acronyms and Definitions
+
+| Acronym |          Definition             |
+| ------- | ------------------------------- |
+|   DOF   |       Degrees of Freedom        |
+|   FK    |       Forward Kinematics        |
+|   IK    |       Inverse Kinematics        |
+|   ROS   |     Robot Operating System      |
+|   RRT   |  Rapidly-exploring Random Trees |
+|   KDL   | Kinematics and Dynamics Library |
 
 ## Reference Materials
 

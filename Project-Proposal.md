@@ -49,7 +49,7 @@ The team consists of a pair and a design keeper as discussed in the development 
 
 ## Management
 
-In this four-week long project, only three weeks are available for developing the software. A total of three sprints will be performed as discussed in the process section to achieve proposed software package. A review meeting is held after every sprint, in which the results from the most recent build, its code coverage report and test suite results are discussed. This also provides an opportunity for the team members/stakeholders to input suggestions and ideas that could be added to the backlog for the next sprint.
+In this four-week long project, only three weeks are available for developing the software. Each sprint will last for one week with 10 hours of dedicated time per week. A total of three sprints will be performed as discussed in the process section to achieve proposed software package. A review meeting is held after every sprint, in which the results from the most recent build, its code coverage report and test suite results are discussed. This also provides an opportunity for the team members/stakeholders to input suggestions and ideas that could be added to the backlog for the next sprint.
 
 ## Acronyms and Definitions
 

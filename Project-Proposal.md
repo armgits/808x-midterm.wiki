@@ -31,7 +31,7 @@ Computing inverse kinematics is done analytically using the Jacobian method. Thi
 
 ## Technologies
 
-C++ with standard above 11 will be the preferred language to utilize object-oriented approach while having faster execution times to satisfy the real-time requirement of this software. CMake build system will be used to build the project, allowing for a modular approach towards maintaining code in different files. Since linear algebra is involved in computing the inverse kinematics, Eigen library will be used to leverage functions for matrix operations required for linear algebra [2]. This library is licensed under the Mozilla Public License (MPL) which works well with proprietary code. This license ensures that the library code will maintain MPL license regardless of the proprietary code license.
+C++ with standard above 11 will be the preferred language to utilize object-oriented approach while having faster execution times to satisfy the real-time requirement of this software. CMake build system will be used to build the project, allowing for a modular approach towards maintaining code in different files. Since linear algebra is involved in computing the inverse kinematics, Eigen library will be used to leverage functions for matrix operations required for linear algebra [2]. This library is licensed under the Mozilla Public License (MPL).
 
 ## Deliverables
 

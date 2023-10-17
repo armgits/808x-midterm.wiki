@@ -13,11 +13,11 @@ The software package will be developed using Pair Programming with driver-naviga
 
 C++ with standard above 11 will be the preferred language to utilize object-oriented approach technology while having faster execution times to satisfy the real-time requirement of this software. CMake build system will be used to build the project, allowing for a modular approach towards maintaining code in different files. Since linear algebra is involved in computing the inverse kinematics, Eigen library will be used to leverage functions for matrix operations required for linear algebra [2]. This library is licensed under the Mozilla Public License (MPL) which works well with proprietary code. This license ensures that the library code will maintain MPL license regardless of the proprietary code license.
 
-## Algorithms/Techniques to be used, planned component function
+## Algorithms/Techniques Involved and Planned Component Function
 
 Computing inverse kinematics is done analytically using the Jacobian method. This involves inverting the Jacobian to map the position space to joint space [3]. The planned component functionality is to receive a target position for the end-effector in 3D cartesian coordinates and output joint angles trajectory for the arm to achieve desired motion to follow the input trajectory. Algorithms from the Eigen library will be used for calculating the inverse of jacobian, matrix multiplication for obtaining transformation matrix for forward kinematics.
 
-## Potential Risks/Unknowns, potential solutions for them
+## Potential Risks/Unknowns and Possible Solutions
 
 An unknown is whether a planner is required to generate joint trajectories. A straight line trajectory is assumed for the motion of end-effector. If this is inadequate, a planner class with RRT* algorithm can be implemented.
 
@@ -25,7 +25,7 @@ An unknown is whether a planner is required to generate joint trajectories. A st
 
 GitHub repository to the software package will be provided which contains the source code in the main branch with the steps to build and integrate the package for simulation. A separate branch consists of the documentation in the form of PDF files. The documentation can also be found in the Wiki page of the project repository.
 
-## Team members and their roles
+## Team Members and Role Assignment
 
 The team consists of a pair and a design keeper as discussed in the development process. The roles are as follows:
 
@@ -35,7 +35,7 @@ The team consists of a pair and a design keeper as discussed in the development 
 |   Abhishekh Reddy    |      Driver     |
 |    Mudit Singal      |  Design Keeper  |
 
-## References (if any)
+## References
 
 1. Software Engineering - The Current Practice - Textbook
 2. Eigen Library - [Link](https://gitlab.com/libeigen/eigen)

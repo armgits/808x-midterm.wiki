@@ -2,6 +2,9 @@
 
 We propose an inverse kinematics solver package for simulating the motion of the 6-DOF articulated arm that will be used on the service rover. Testing the software packages for performing various tasks using the actual arm such as picking and placing objects and operating machine interfaces such as levers, knobs and switches requires verification of the arm motion in a simulation environment. The IK solver package receives a target end-effector position from other software packages responsible for moving the arm to perform tasks. The output will be a stream of joint angles required to move the arm to the target coordinate.
 
+<p align="center"><img src="https://github.com/armgits/808x-midterm/blob/documentation/images/SoftwareDiagram.png" height="250"></p>
+<em><p style="text-align: center;">Proposed software diagram</p></em>
+
 ## Outline of Design and Development Process
 
 An initial requirement elicitation is done to create an initial backlog of properties and functionality of the software package. Significant concepts from the backlog are then extracted and used to create a UML diagram consisting of classes and their relations which is further implemented [1].

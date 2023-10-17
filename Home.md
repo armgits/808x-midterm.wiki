@@ -4,6 +4,8 @@ ENPM808X - Mudit Singal, Abhishekh Reddy and Abhimanyu Saxena
 This wiki is the documentation of Inverse Kinematics solver software package
 for a 6 degrees of freedom articulated arm.
 
+PDF version of the contents can be found [here](https://github.com/armgits/808x-midterm/tree/documentation) in the **Code** section of this repository in the `documentation` branch.
+
 ## Contents
 
 - [Project Proposal](https://github.com/armgits/808x-midterm/wiki/Project-Proposal)

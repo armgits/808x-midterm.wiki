@@ -13,12 +13,12 @@ TODO: Add a CRC cards diagram
 ## UML Diagram
 
 <p align="center"><img src="https://github.com/armgits/808x-midterm/blob/documentation/images/Class_Diagram.png" height="250"></p>
-<em><p align="center"> Proposed software diagram </p></em>
+<em><p align="center"> Class diagram </p></em>
 
 ## Activity Diagram
 
 <p align="center"><img src="https://github.com/armgits/808x-midterm/blob/documentation/images/Activity_Diagram.png" height="250"></p>
-<em><p align="center"> Proposed software diagram </p></em>
+<em><p align="center"> Activity diagram </p></em>
 
 ## Dependency Graph
 TODO: Add a dependency graph
